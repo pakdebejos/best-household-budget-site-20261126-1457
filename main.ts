@@ -1,3 +1,8 @@
+// The Harper Household Ledger — entry for make.fun's household budget bounty.
+// This program stages the static site under app/ and the screenshots into
+// /output and writes dossier.json through the vendored frontend helper.
+// The site needs no build step and no network: app/index.html plus its
+// own app/*.js files are the whole product, figures invented but consistent.
 // A working best-site-01 entry (Node 22, standard library only): the site is this directory's app/ folder, plain
 // static files a browser opens at app/index.html (ES modules, CSS, no build step), its content held in its own files:
 // nothing it runs, styles or shows loads over the network. The program hands it in: it copies app/ and screenshots/
